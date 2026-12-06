@@ -1,0 +1,4 @@
+﻿Equipement,Grandeur,DWSIM_fichier,Python_v2,Verification_recalculee,Python_v1,Statut_v1
+Turbine X-1,rendement isentropique,0.75,0.75,0.7499999999999993,3.063,INVALIDE (>1) : calibration sur x2 supprimee
+Pompe PUMP-1,rendement,0.75,0.75,0.75,0.594,"estimation par calibration sur T4, NON officielle : abandonnee"
+Cycle,rendement thermique net,0.0248472260002814,0.02495772662019441,0.7316357558709993,,3e colonne = eta_th / eta_Carnot
